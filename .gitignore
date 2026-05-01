@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables — never commit secrets
+.env
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# SQLite database
+*.db
+
+# Logs
+*.log
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# pytest / coverage
+.pytest_cache/
+htmlcov/
+.coverage
+
+# JetBrains IDE
+.idea/
+out/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Ad-hoc test output
+ai_test_result.json
+

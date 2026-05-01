@@ -1,0 +1,25 @@
+# QA Genie — Alembic Migrations
+
+Migration scripts for the QA Genie SQLite database.
+
+## Usage
+
+```bash
+# Apply all pending migrations
+alembic upgrade head
+
+# Create a new migration after changing a model
+alembic revision --autogenerate -m "describe_change"
+alembic upgrade head
+
+# Roll back the last migration
+alembic downgrade -1
+```
+
+## Migration Chain
+
+| Revision | Description |
+|----------|-------------|
+| `2699126adedb` | baseline_schema — adds `actual_result` to `test_cases` |
+| `940f10f6e543` | add_jira_ticket_cache — adds `jira_ticket_cache` table |
+| `b3f2a1c9d4e7` | add_pushed_jira_key_to_bug_reports — tracks Jira key after push |
